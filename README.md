@@ -1,1 +1,3 @@
 media
+
+외부 한국어 SNS 스킬 흡수 안내(2026-12-06): [SKILLS-INTEGRATION.md](SKILLS-INTEGRATION.md)
